@@ -37,6 +37,15 @@ function copyRecursive(src, dest) {
   }
 }
 
+function minifyCssSafe(css) {
+  return css
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*([{}:;,])\s*/g, '$1')
+    .replace(/;}/g, '}')
+    .trim();
+}
+
 function escapeHtml(str) {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -380,6 +389,10 @@ function main() {
 
   const config = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf8'));
   const layoutTemplate = fs.readFileSync(LAYOUT_PATH, 'utf8');
+  const cssPath = path.join(ASSETS_DIR, 'css', 'styles.css');
+  const inlinedCss = fs.existsSync(cssPath)
+    ? minifyCssSafe(fs.readFileSync(cssPath, 'utf8'))
+    : '';
 
   emptyDir(DIST_DIR);
 
@@ -454,6 +467,7 @@ function main() {
       LOGO_URL: encodeImagePath(config.assets.logo),
       OG_IMAGE_URL: `${config.domain}/${encodeURIComponent(config.assets.ogImage)}`,
       HERO_BG_URL: heroImageUrl,
+      INLINE_CSS: inlinedCss,
       TRACKING_HEAD: trackingHeadSnippet,
       SCHEMA_JSON: buildSchemaJson(config, page, canonicalUrl),
       YEAR: currentYear,
