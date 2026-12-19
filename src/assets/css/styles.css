@@ -1,27 +1,37 @@
 /* ==========================================================================
-   Palette 1 (Steel #1E293B + Orange #EA580C + Snow #F8FAFC) + Pattern C
-   Mobile-First High-Conversion Architecture
+   Palette 1 (Steel #1E293B + High-Contrast Orange #C2410C/#EA580C + Snow #F8FAFC)
+   Pattern C + Zero-CLS Font Fallback + WCAG AA Contrast
    ========================================================================== */
+
+@font-face {
+  font-family: 'CairoFallback';
+  src: local('Tahoma'), local('Arial');
+  size-adjust: 96%;
+  ascent-override: 118%;
+  descent-override: 38%;
+  line-gap-override: 0%;
+}
 
 :root {
   --color-primary: #1E293B;
   --color-primary-dark: #0F172A;
   --color-accent: #EA580C;
-  --color-accent-hover: #C2410C;
+  --color-accent-btn: #C2410C;
+  --color-accent-hover: #9A3412;
   --color-bg: #F8FAFC;
   --color-surface: #FFFFFF;
   --color-border: #E2E8F0;
   --color-text: #0F172A;
   --color-text-muted: #475569;
-  --color-wa: #16A34A;
-  --color-wa-hover: #15803D;
+  --color-wa: #15803D;
+  --color-wa-hover: #166534;
 
   --radius-card: 20px;
   --radius-pill: 9999px;
   --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.06);
   --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.10);
   --shadow-fab: 0 6px 18px rgba(15, 23, 42, 0.24);
-  --font-main: 'Cairo', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-main: 'Cairo', 'CairoFallback', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 *,
@@ -63,7 +73,6 @@ textarea {
   touch-action: manipulation;
 }
 
-/* Prevent iOS Safari Auto-Zoom on Form Fields */
 input,
 select,
 textarea {
@@ -93,7 +102,7 @@ textarea {
 }
 
 /* ==========================================================================
-   Buttons (Pattern C Pill Shape & High Contrast)
+   Buttons (Pattern C Pill Shape & WCAG AA High Contrast >= 4.5:1)
    ========================================================================== */
 .btn {
   display: inline-flex;
@@ -125,9 +134,9 @@ textarea {
 }
 
 .btn--accent {
-  background-color: var(--color-accent);
+  background-color: var(--color-accent-btn);
   color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(234, 88, 12, 0.28);
+  box-shadow: 0 4px 14px rgba(194, 65, 12, 0.28);
 }
 
 .btn--accent:hover {
@@ -137,7 +146,7 @@ textarea {
 .btn--whatsapp {
   background-color: var(--color-wa);
   color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.26);
+  box-shadow: 0 4px 14px rgba(21, 128, 61, 0.26);
 }
 
 .btn--whatsapp:hover {
@@ -156,8 +165,8 @@ textarea {
 }
 
 .btn--outline-light {
-  background-color: rgba(255, 255, 255, 0.10);
-  border-color: rgba(255, 255, 255, 0.72);
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.80);
   color: #FFFFFF;
 }
 
@@ -181,7 +190,7 @@ textarea {
 }
 
 /* ==========================================================================
-   Sticky Compact Header (Single-Row on Mobile)
+   Sticky Compact Header (Fixed Height Prevents Font-Swap CLS)
    ========================================================================== */
 .site-header {
   position: sticky;
@@ -198,7 +207,7 @@ textarea {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  min-height: 62px;
+  height: 62px;
   position: relative;
 }
 
@@ -226,7 +235,7 @@ textarea {
 }
 
 .brand__name {
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   font-weight: 800;
   color: var(--color-primary);
   white-space: nowrap;
@@ -238,6 +247,7 @@ textarea {
   font-size: 0.72rem;
   color: var(--color-text-muted);
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .header-actions {
@@ -282,7 +292,7 @@ textarea {
   left: 0;
   right: 0;
   background-color: var(--color-surface);
-  border-bottom: 2px solid var(--color-accent);
+  border-bottom: 2px solid var(--color-accent-btn);
   box-shadow: var(--shadow-md);
   padding: 12px 16px 16px;
 }
@@ -314,13 +324,13 @@ textarea {
 
 .nav-link:hover,
 .nav-link.is-active {
-  background-color: var(--color-accent);
+  background-color: var(--color-accent-btn);
   color: #FFFFFF;
 }
 
 @media (min-width: 960px) {
   .header-inner {
-    min-height: 74px;
+    height: 74px;
   }
 
   .brand__logo {
@@ -365,7 +375,7 @@ textarea {
 }
 
 /* ==========================================================================
-   Hero Banner (CSS Background + Gradient Overlay - Above the Fold Mobile)
+   Hero Banner (Preloaded Background + Gradient Overlay + Stable Height)
    ========================================================================== */
 .hero {
   position: relative;
@@ -378,10 +388,12 @@ textarea {
   background-repeat: no-repeat;
   color: #FFFFFF;
   padding: 28px 0 34px;
+  min-height: 360px;
 }
 
 .hero--sub {
   padding: 24px 0 28px;
+  min-height: 260px;
 }
 
 .hero__content {
@@ -392,9 +404,9 @@ textarea {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background-color: rgba(234, 88, 12, 0.22);
-  border: 1px solid rgba(251, 146, 60, 0.65);
-  color: #FFEDD5;
+  background-color: rgba(194, 65, 12, 0.42);
+  border: 1px solid rgba(251, 146, 60, 0.72);
+  color: #FFF7ED;
   padding: 5px 14px;
   border-radius: var(--radius-pill);
   font-size: 0.82rem;
@@ -446,10 +458,12 @@ textarea {
 @media (min-width: 768px) {
   .hero {
     padding: 54px 0 60px;
+    min-height: 410px;
   }
 
   .hero--sub {
     padding: 42px 0 46px;
+    min-height: 290px;
   }
 
   .hero__ctas .btn {
@@ -478,7 +492,7 @@ textarea {
 
 .section-kicker {
   display: inline-block;
-  color: var(--color-accent);
+  color: var(--color-accent-btn);
   font-size: 0.88rem;
   font-weight: 800;
   margin-bottom: 4px;
@@ -650,8 +664,8 @@ textarea {
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background-color: rgba(234, 88, 12, 0.12);
-  color: var(--color-accent);
+  background-color: rgba(194, 65, 12, 0.12);
+  color: var(--color-accent-btn);
   flex-shrink: 0;
 }
 
@@ -692,8 +706,8 @@ textarea {
 
 .filter-pill.is-active,
 .filter-pill:hover {
-  background-color: var(--color-accent);
-  border-color: var(--color-accent);
+  background-color: var(--color-accent-btn);
+  border-color: var(--color-accent-btn);
   color: #FFFFFF;
 }
 
@@ -759,7 +773,7 @@ textarea {
 }
 
 /* ==========================================================================
-   Content Cards, Steps, Info Boxes & Quick WhatsApp Form
+   Content Cards, Info Boxes & Quick WhatsApp Form
    ========================================================================== */
 .info-grid {
   display: grid;
@@ -808,7 +822,7 @@ textarea {
   position: absolute;
   right: 0;
   top: 0;
-  color: var(--color-accent);
+  color: var(--color-accent-btn);
   font-weight: 800;
 }
 
@@ -848,7 +862,7 @@ textarea {
 }
 
 .form-group .req {
-  color: var(--color-accent);
+  color: var(--color-accent-btn);
 }
 
 .form-group input,
@@ -868,7 +882,7 @@ textarea {
 .form-group select:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: var(--color-accent);
+  border-color: var(--color-accent-btn);
   background-color: #FFFFFF;
 }
 
@@ -1015,11 +1029,12 @@ textarea {
 .dev-credit-link {
   display: inline-block;
   font-weight: 700;
+  color: #E2E8F0;
   background: linear-gradient(90deg, #CBD5E1 0%, #FFFFFF 45%, #FDBA74 55%, #CBD5E1 100%);
   background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
-  color: transparent;
+  -webkit-text-fill-color: transparent;
   animation: devShimmer 4.5s linear infinite;
 }
 
@@ -1058,7 +1073,7 @@ textarea {
 }
 
 .fab-btn--call {
-  background-color: var(--color-accent);
+  background-color: var(--color-accent-btn);
 }
 
 .fab-btn--whatsapp {
