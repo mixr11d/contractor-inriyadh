@@ -28,10 +28,21 @@
   <link rel="icon" type="image/webp" href="{{LOGO_URL}}" />
   <link rel="apple-touch-icon" href="{{OG_IMAGE_URL}}" />
 
-  <!-- Google Fonts: Cairo -->
+  <!-- Preload Hero LCP Image Immediately -->
+  <link rel="preload" as="image" href="{{HERO_BG_URL}}" fetchpriority="high" />
+
+  <!-- Non-blocking Google Fonts: Cairo -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" />
+  </noscript>
 
   <!-- Central Tracking Config & Google Ads -->
   {{TRACKING_HEAD}}
@@ -39,8 +50,10 @@
   <!-- LocalBusiness Schema -->
   <script type="application/ld+json">{{SCHEMA_JSON}}</script>
 
-  <!-- Styles & Scripts -->
-  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <!-- Inlined Critical Styles (Zero Render-Blocking CSS Request) -->
+  <style>{{INLINE_CSS}}</style>
+
+  <!-- Deferred Scripts -->
   <script src="/assets/js/tracking.js" defer></script>
   <script src="/assets/js/site.js" defer></script>
 </head>
