@@ -36,7 +36,10 @@
       "epoxy-flooring": "epoxy-flooring (1)_result.webp",
       "gallery": "riyadh-stone-10_result.webp",
       "about": "marble-chips-5_result.webp",
-      "contact": "riyadh-stone-15_result.webp"
+      "contact": "riyadh-stone-15_result.webp",
+      "faq": "riyadh-stone-12_result.webp",
+      "privacy-policy": "marble-chips-8_result.webp",
+      "terms": "tile-installation-2_result.webp"
     }
   },
   "tracking": {
@@ -235,6 +238,30 @@
       "title": "اتصل بنا لطلب معاينة مجانية بالرياض | مقاول الرياض أبو ذياب",
       "description": "تواصل مع مقاول الرياض أبو ذياب اتصالاً أو واتساب لحجز معاينة مجانية في شمال وشرق وكل الرياض لأعمال كسر الرخام والحجر والبلاط والإيبوكسي.",
       "heroKey": "contact"
+    },
+    {
+      "source": "faq.html",
+      "slug": "faq",
+      "navKey": "faq",
+      "title": "الأسئلة الشائعة | مقاول الرياض أبو ذياب",
+      "description": "إجابات شاملة لأكثر الأسئلة شيوعاً حول تركيب كسر الرخام وحجر الرياض والبلاط والإيبوكسي والمعاينة المجانية في الرياض.",
+      "heroKey": "faq"
+    },
+    {
+      "source": "privacy-policy.html",
+      "slug": "privacy-policy",
+      "navKey": "privacy-policy",
+      "title": "سياسة الخصوصية | مقاول الرياض أبو ذياب",
+      "description": "سياسة الخصوصية وحماية بيانات العملاء لموقع مقاول الرياض أبو ذياب.",
+      "heroKey": "privacy-policy"
+    },
+    {
+      "source": "terms.html",
+      "slug": "terms",
+      "navKey": "terms",
+      "title": "الشروط والأحكام | مقاول الرياض أبو ذياب",
+      "description": "الشروط والأحكام العامة لاستخدام موقع وطلب خدمات مقاول الرياض أبو ذياب.",
+      "heroKey": "terms"
     },
     {
       "source": "404.html",
