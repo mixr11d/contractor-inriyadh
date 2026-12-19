@@ -1,0 +1,13 @@
+{
+  "name": "contractor-riyadh-site",
+  "version": "1.0.0",
+  "description": "الموقع الرسمي لمقاول الرياض أبو ذياب لتركيب كسر الرخام وحجر الرياض والبلاط والإيبوكسي",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/build.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
