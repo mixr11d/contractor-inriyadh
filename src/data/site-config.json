@@ -1,0 +1,248 @@
+{
+  "business": {
+    "fullName": "مقاول الرياض لتركيب كسر الرخام وحجر الرياض والبلاط والإيبوكسي",
+    "shortName": "مقاول الرياض أبو ذياب",
+    "specialty": "مقاول",
+    "description": "مقاول الرياض أبو ذياب لتنفيذ وتركيب أعمال كسر الرخام بكل أنواعه وتركيب واجهات حجر الرياض للمباني وتركيب البلاط للجدران والأرضيات بكل أنواعه وأشكاله وتنفيذ إيبوكسي أرضيات سادة وثلاثي أبعاد بخبرة طويلة وفريق عمل متكامل وبأسعار مناسبة ومخفضة",
+    "city": "الرياض",
+    "districts": "كل الرياض مع التركيز على شمال وشرق الرياض",
+    "freeInspection": "نعم",
+    "warranty": "ضمان تنفيذ حسب الطلب",
+    "features": [
+      "نحافظ على نظافة المكان والأثاث",
+      "جودة مواد أصلية",
+      "تنفيذ حسب الطلب",
+      "فريق عمل محترف",
+      "أسعار مناسبة ومخفضة",
+      "معاينة مجانية نصل لمكانك",
+      "مصداقية تعامل وسرعة إنجاز"
+    ]
+  },
+  "contact": {
+    "phoneDisplay": "0508262938",
+    "phoneHref": "tel:0508262938",
+    "whatsappNumber": "966508262938",
+    "whatsappDefaultMessage": "السلام عليكم، جيتك من قوقل لطلب خدمة "
+  },
+  "domain": "https://contractor-riyadh.pages.dev",
+  "assets": {
+    "logo": "logo-contractor-riyadh_result.webp",
+    "ogImage": "logo-contractor-riyadh.jpeg",
+    "heroImages": {
+      "home": "riyadh-stone-1_result.webp",
+      "marble-chips": "marble-chips-1_result.webp",
+      "riyadh-stone": "riyadh-stone-3_result.webp",
+      "tile-installation": "tile-installation-1_result.webp",
+      "epoxy-flooring": "epoxy-flooring (1)_result.webp",
+      "gallery": "riyadh-stone-10_result.webp",
+      "about": "marble-chips-5_result.webp",
+      "contact": "riyadh-stone-15_result.webp"
+    }
+  },
+  "tracking": {
+    "conversionId": "",
+    "labels": {
+      "call": "",
+      "whatsapp": "",
+      "form_whatsapp": ""
+    },
+    "excludedPhones": [
+      "966550955223",
+      "0550955223"
+    ]
+  },
+  "developer": {
+    "name": "مؤسسة mix للمواقع والإعلانات",
+    "whatsappNumber": "966550955223",
+    "whatsappMessage": "السلام عليكم، أرغب في الاستفسار عن تصميم وتطوير موقع إلكتروني برمجي وربطه بإعلانات قوقل."
+  },
+  "services": [
+    {
+      "id": "marble-chips",
+      "slug": "marble-chips",
+      "title": "تركيب كسر الرخام",
+      "shortTitle": "كسر الرخام",
+      "subtitle": "واجهات وأرضيات كسر رخام بألوان ثابتة ومقاومة عالية لحرارة الرياض",
+      "description": "تنفيذ وتركيب أعمال كسر الرخام واجهات وأرضيات بكل أنواعه بجودة مواد أصلية وعزل متين يحافظ على المبنى.",
+      "coverImage": "marble-chips-1_result.webp",
+      "images": [
+        "marble-chips-1_result.webp",
+        "marble-chips-2_result.webp",
+        "marble-chips-3_result.webp",
+        "marble-chips-4_result.webp",
+        "marble-chips-5_result.webp",
+        "marble-chips-6_result.webp",
+        "marble-chips-7_result.webp",
+        "marble-chips-8_result.webp",
+        "marble-chips-9_result.webp",
+        "marble-chips-10_result.webp",
+        "marble-chips-11_result.webp",
+        "marble-chips-12_result.webp",
+        "marble-chips-13_result.webp",
+        "marble-chips-14_result.webp",
+        "marble-chips-15_result.webp",
+        "marble-chips-16_result.webp"
+      ]
+    },
+    {
+      "id": "riyadh-stone",
+      "slug": "riyadh-stone",
+      "title": "تركيب واجهات حجر الرياض",
+      "shortTitle": "حجر الرياض",
+      "subtitle": "توريد وتركيب واجهات حجر الرياض للمباني والفلل والقصور بدقة هندسية",
+      "description": "تركيب واجهات حجر الرياض للمباني السكنية والتجارية بأسلوب ميكانيكي أو تقليدي متين وتشطيب فاخر حسب الطلب.",
+      "coverImage": "riyadh-stone-1_result.webp",
+      "images": [
+        "riyadh-stone-1_result.webp",
+        "riyadh-stone-2_result.webp",
+        "riyadh-stone-3_result.webp",
+        "riyadh-stone-4_result.webp",
+        "riyadh-stone-5_result.webp",
+        "riyadh-stone-7_result.webp",
+        "riyadh-stone-10_result.webp",
+        "riyadh-stone-11_result.webp",
+        "riyadh-stone-12_result.webp",
+        "riyadh-stone-13_result.webp",
+        "riyadh-stone-14_result.webp",
+        "riyadh-stone-15_result.webp",
+        "riyadh-stone-16_result.webp",
+        "riyadh-stone-17_result.webp",
+        "riyadh-stone-19_result.webp",
+        "riyadh-stone-20_result.webp",
+        "riyadh-stone-21_result.webp",
+        "riyadh-stone-22_result.webp"
+      ]
+    },
+    {
+      "id": "tile-installation",
+      "slug": "tile-installation",
+      "title": "تركيب البلاط والرخام",
+      "shortTitle": "تركيب البلاط",
+      "subtitle": "تركيب بلاط عادي ورخام وبورسلان للأرضيات والجدران بميزان ليزر دقيق",
+      "description": "تركيب البلاط للجدران والأرضيات بكل أنواعه وأشكاله من بلاط عادي ورخام وسيراميك وبورسلان مع فواصل متساوية.",
+      "coverImage": "tile-installation-1_result.webp",
+      "images": [
+        "tile-installation-1_result.webp",
+        "tile-installation-2_result.webp",
+        "tile-installation-3_result.webp",
+        "tile-installation (2)_result.webp",
+        "tile-installation (3)_result.webp",
+        "tile-installation (4)_result.webp",
+        "tile-installation (5)_result.webp",
+        "tile-installation (6)_result.webp",
+        "tile-installation (7)_result.webp",
+        "tile-installation (8)_result.webp",
+        "tile-installation (9)_result.webp",
+        "tile-installation (10)_result.webp",
+        "tile-installation (11)_result.webp",
+        "tile-installation (12)_result.webp"
+      ]
+    },
+    {
+      "id": "epoxy-flooring",
+      "slug": "epoxy-flooring",
+      "title": "إيبوكسي أرضيات سادة و3D",
+      "shortTitle": "إيبوكسي أرضيات",
+      "subtitle": "تنفيذ إيبوكسي أرضيات سادة ومناظر ثلاثي الأبعاد مقاوم للخدش والرطوبة",
+      "description": "تنفيذ أرضيات الإيبوكسي السادة والمناظر ثلاثية الأبعاد للمنازل والمستودعات والمعارض والمواقف بلمعة أصلية وعمر طويل.",
+      "coverImage": "epoxy-flooring (1)_result.webp",
+      "images": [
+        "epoxy-flooring (1)_result.webp",
+        "epoxy-flooring (2)_result.webp",
+        "epoxy-flooring (3)_result.webp",
+        "epoxy-flooring (4)_result.webp",
+        "epoxy-flooring (5)_result.webp",
+        "epoxy-flooring (6)_result.webp",
+        "epoxy-flooring (7)_result.webp",
+        "epoxy-flooring (7)_result_result_result.webp",
+        "epoxy-flooring (8)_result.webp",
+        "epoxy-flooring (8)_result_result_result.webp",
+        "epoxy-flooring (9)_result.webp",
+        "epoxy-flooring (9)_result_result_result.webp",
+        "epoxy-flooring (10)_result.webp",
+        "epoxy-flooring (11)_result.webp",
+        "epoxy-flooring (12)_result.webp",
+        "epoxy-flooring (13)_result.webp",
+        "epoxy-flooring (14)_result.webp",
+        "epoxy-flooring (14)_result_result.webp",
+        "epoxy-flooring (15)_result.webp",
+        "epoxy-flooring (15)_result_result.webp",
+        "epoxy-flooring (16)_result.webp"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "source": "index.html",
+      "slug": "",
+      "navKey": "home",
+      "title": "مقاول الرياض أبو ذياب | تركيب كسر الرخام وحجر الرياض والبلاط والإيبوكسي",
+      "description": "مقاول الرياض أبو ذياب لتنفيذ وتركيب كسر الرخام وواجهات حجر الرياض والبلاط والرخام وإيبوكسي الأرضيات السادة وثلاثي الأبعاد في شمال وشرق وكل الرياض مع معاينة مجانية.",
+      "heroKey": "home"
+    },
+    {
+      "source": "marble-chips.html",
+      "slug": "marble-chips",
+      "navKey": "marble-chips",
+      "title": "تركيب كسر الرخام بالرياض | واجهات وأرضيات | مقاول الرياض أبو ذياب",
+      "description": "أفضل مقاول تركيب كسر الرخام بالرياض واجهات وأرضيات بمواد أصلية مقاومة للحرارة، تنفيذ احترافي وضمان حسب الطلب ومعاينة مجانية.",
+      "heroKey": "marble-chips"
+    },
+    {
+      "source": "riyadh-stone.html",
+      "slug": "riyadh-stone",
+      "navKey": "riyadh-stone",
+      "title": "تركيب واجهات حجر الرياض | توريد وتنفيذ | مقاول الرياض أبو ذياب",
+      "description": "مقاول تركيب واجهات حجر الرياض للمباني والفلل في شمال وشرق الرياض بأعلى جودة مواد أصلية وأسعار مناسبة ومعاينة مجانية.",
+      "heroKey": "riyadh-stone"
+    },
+    {
+      "source": "tile-installation.html",
+      "slug": "tile-installation",
+      "navKey": "tile-installation",
+      "title": "تركيب البلاط والرخام بالرياض | أرضيات وجدران | مقاول الرياض أبو ذياب",
+      "description": "معلم ومقاول تركيب بلاط عادي ورخام وبورسلان للأرضيات والجدران بالرياض بدقة متناهية ونظافة تامة للمكان وأسعار مخفضة.",
+      "heroKey": "tile-installation"
+    },
+    {
+      "source": "epoxy-flooring.html",
+      "slug": "epoxy-flooring",
+      "navKey": "epoxy-flooring",
+      "title": "إيبوكسي أرضيات بالرياض سادة وثلاثي الأبعاد | مقاول الرياض أبو ذياب",
+      "description": "تنفيذ إيبوكسي أرضيات سادة ومناظر ثلاثي الأبعاد بالرياض بجودة أصلية ولمعان فائق ومقاومة عالية للرطوبة والخدش مع معاينة مجانية.",
+      "heroKey": "epoxy-flooring"
+    },
+    {
+      "source": "gallery.html",
+      "slug": "gallery",
+      "navKey": "gallery",
+      "title": "معرض الأعمال | مقاول الرياض أبو ذياب",
+      "description": "شاهد نماذج أعمالنا الفعلية في تركيب كسر الرخام وواجهات حجر الرياض والبلاط والرخام وإيبوكسي الأرضيات في الرياض.",
+      "heroKey": "gallery"
+    },
+    {
+      "source": "about.html",
+      "slug": "about",
+      "navKey": "about",
+      "title": "من نحن ومميزاتنا | مقاول الرياض أبو ذياب",
+      "description": "تعرف على مقاول الرياض أبو ذياب: خبرة طويلة، فريق عمل محترف، مواد أصلية، نظافة للمكان والأثاث، وأسعار مناسبة في شمال وشرق الرياض.",
+      "heroKey": "about"
+    },
+    {
+      "source": "contact.html",
+      "slug": "contact",
+      "navKey": "contact",
+      "title": "اتصل بنا لطلب معاينة مجانية بالرياض | مقاول الرياض أبو ذياب",
+      "description": "تواصل مع مقاول الرياض أبو ذياب اتصالاً أو واتساب لحجز معاينة مجانية في شمال وشرق وكل الرياض لأعمال كسر الرخام والحجر والبلاط والإيبوكسي.",
+      "heroKey": "contact"
+    },
+    {
+      "source": "404.html",
+      "slug": "404",
+      "navKey": "",
+      "title": "الصفحة غير موجودة | مقاول الرياض أبو ذياب",
+      "description": "عذراً، الصفحة المطلوبة غير متوفرة. يمكنك العودة إلى الرئيسية أو التواصل معنا مباشرة.",
+      "heroKey": "home"
+    }
+  ]
+}
