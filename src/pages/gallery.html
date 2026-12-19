@@ -1,0 +1,44 @@
+<section class="hero hero--sub" style="--hero-bg: url('{{HERO_BG_URL}}');">
+  <div class="container hero__content">
+    <span class="hero__badge">أعمال منفذة في {{CITY}} • جودة مواد أصلية</span>
+    <h1 class="hero__title">معرض أعمال {{SITE_SHORT_NAME}}</h1>
+    <p class="hero__subtitle">
+      مجموعة مصنفة من أعمالنا الفعلية في تركيب كسر الرخام، واجهات حجر الرياض، تركيب البلاط والرخام، وإيبوكسي الأرضيات السادة وثلاثي الأبعاد.
+    </p>
+    <div class="hero__ctas">
+      <a href="{{PHONE_HREF}}" class="btn btn--accent btn--lg">اتصال مباشر: {{PHONE_DISPLAY}}</a>
+      <a href="{{WHATSAPP_URL}}" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">طلب عمل مشابه واتساب</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-kicker">اختر التصنيف لعرض الأعمال</span>
+      <h2 class="section-title">تصفية معرض الأعمال حسب الخدمة</h2>
+      <p class="section-lead">اضغط على أي صورة لعرضها بالحجم الكامل ومعاينة تفاصيل التنفيذ.</p>
+    </header>
+
+    <div class="gallery-filters" role="group" aria-label="تصفية معرض الأعمال">
+      {{GALLERY_FILTERS}}
+    </div>
+
+    {{GALLERY_ALL}}
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="cta-banner">
+      <h2 class="cta-banner__title">هل ترغب في معاينة مجانية لمشروعك في {{CITY}}؟</h2>
+      <p class="cta-banner__desc">
+        فريق {{SITE_SHORT_NAME}} يصل لمكانك في {{DISTRICTS}} لمعاينة الموقع وتقديم السعر المخفض والمناسب.
+      </p>
+      <div class="cta-banner__actions">
+        <a href="{{PHONE_HREF}}" class="btn btn--accent btn--lg">اتصل الآن: {{PHONE_DISPLAY}}</a>
+        <a href="{{WHATSAPP_URL}}" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">تواصل واتساب</a>
+      </div>
+    </div>
+  </div>
+</section>
