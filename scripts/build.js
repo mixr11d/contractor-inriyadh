@@ -57,10 +57,6 @@ function buildWhatsappUrl(number, message) {
 }
 
 function buildServiceCardsHtml(config) {
-  const waBase = buildWhatsappUrl(
-    config.contact.whatsappNumber,
-    config.contact.whatsappDefaultMessage
-  );
   return config.services
     .map((service) => {
       const imgUrl = encodeImagePath(service.coverImage);
@@ -329,16 +325,14 @@ Sitemap: ${config.domain}/sitemap.xml
 `;
 }
 
-function buildRedirectsFile() {
-  return `/index.html / 301
-/marble-chips.html /marble-chips/ 301
-/riyadh-stone.html /riyadh-stone/ 301
-/tile-installation.html /tile-installation/ 301
-/epoxy-flooring.html /epoxy-flooring/ 301
-/gallery.html /gallery/ 301
-/about.html /about/ 301
-/contact.html /contact/ 301
-`;
+function buildRedirectsFile(config) {
+  const lines = ['/index.html / 301'];
+  for (const page of config.pages) {
+    if (page.slug && page.slug !== '404') {
+      lines.push(`/${page.source} /${page.slug}/ 301`);
+    }
+  }
+  return lines.join('\n') + '\n';
 }
 
 function buildHeadersFile() {
@@ -484,7 +478,7 @@ function main() {
 
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), buildSitemapXml(config), 'utf8');
   fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), buildRobotsTxt(config), 'utf8');
-  fs.writeFileSync(path.join(DIST_DIR, '_redirects'), buildRedirectsFile(), 'utf8');
+  fs.writeFileSync(path.join(DIST_DIR, '_redirects'), buildRedirectsFile(config), 'utf8');
   fs.writeFileSync(path.join(DIST_DIR, '_headers'), buildHeadersFile(), 'utf8');
 
   console.log(`Build completed successfully! Pages built: ${config.pages.length}`);
